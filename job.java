@@ -1,1 +1,1 @@
-echo Hello Cvr
+echo Hello Cvr College Of Engineering
